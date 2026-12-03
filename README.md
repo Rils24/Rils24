@@ -16,6 +16,7 @@
 Hello there! I'm **_Syahril Aprialsyah_**, an Information Systems student and web developer from Padang, Indonesia. I enjoy building information systems that help organizations work more neatly and efficiently, from ERP and attendance systems to registration platforms. I'm used to working directly with clients: gathering requirements, analyzing the system, and turning it into features that fit their workflow. Right now I'm building projects with **Laravel**, **Filament**, **Next.js** and **Supabase**.
 
 <br clear="right"/>
+<br/>
 
 <p align="center">
   <img src="assets/info.svg" width="100%" alt="Education, location, experience and focus"/>
