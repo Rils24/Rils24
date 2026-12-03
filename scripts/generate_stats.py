@@ -221,10 +221,10 @@ def stats_svg(s, name):
 def streak_svg(s):
     total, first, cur, cur_range, longest, longest_range = streaks(s["days"], s["today"])
     today = s["today"]
-    cols = [110, 247.5, 385]
+    cols = [85, 230, 367]
     body = (
-        f'<line x1="178" y1="40" x2="178" y2="160" stroke="{BORDER}"/>'
-        f'<line x1="317" y1="40" x2="317" y2="160" stroke="{BORDER}"/>'
+        f'<line x1="165" y1="40" x2="165" y2="160" stroke="{BORDER}"/>'
+        f'<line x1="295" y1="40" x2="295" y2="160" stroke="{BORDER}"/>'
     )
     # total
     body += (

@@ -17,32 +17,9 @@ Hello there! I'm **_Syahril Aprialsyah_**, an Information Systems student and we
 
 <br clear="right"/>
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <h3>🎓</h3>
-      <b>Education</b><br/>
-      <sub>Information Systems<br/>UIN Imam Bonjol Padang</sub>
-    </td>
-    <td align="center" width="50%">
-      <h3>📍</h3>
-      <b>Location</b><br/>
-      <sub>Padang, West Sumatra<br/>Indonesia</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3>💼</h3>
-      <b>Experience</b><br/>
-      <sub>ERP System · Time Language Center<br/>Attendance System · Ponpes YATI<br/>Web Dev Intern · Kominfo</sub>
-    </td>
-    <td align="center">
-      <h3>🚀</h3>
-      <b>Focus</b><br/>
-      <sub>Information Systems · ERP<br/>Web Apps · Requirements Analysis</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/info.svg" width="100%" alt="Education, location, experience and focus"/>
+</p>
 
 <h2 align="center">⚙️ Technologies</h2>
 
