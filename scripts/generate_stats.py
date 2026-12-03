@@ -282,17 +282,63 @@ def graph_svg(s, name, n_days=31):
         f'<text x="{W / 2}" y="{H - 14}" text-anchor="middle" font-size="12" font-weight="600" fill="{TEXT}">Days</text>'
         f'<text transform="translate(20 {top + ph / 2}) rotate(-90)" text-anchor="middle" font-size="12" font-weight="600" fill="{TEXT}">Contributions</text>'
     )
+    # Images in a README cannot react to the mouse, so the "interaction" is an
+    # entrance animation: the line and area are revealed left to right by a
+    # growing clip, each point pops in as the reveal reaches it, values appear
+    # above the points, and the peak and today keep pulsing.
+    start, dur = 0.3, 2.4  # seconds
+    at = lambda i: start + dur * i / (n_days - 1)
+
+    total = sum(values)
+    body += f'<text x="{W - right}" y="34" text-anchor="end" font-size="11" fill="{MUTED}">Last {n_days} days · {total:,} contributions</text>'
+
     pts = " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(values))
     area = f"{left},{top + ph} {pts} {W - right},{top + ph}"
     body += (
+        '<style>'
+        '.dot{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.3,1.6,.5,1) forwards}'
+        '.val{opacity:0;animation:rise .5s ease-out forwards}'
+        '@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}'
+        '@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}'
+        '</style>'
         f'<defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">'
-        f'<stop offset="0" stop-color="{TEXT}" stop-opacity="0.18"/><stop offset="1" stop-color="{TEXT}" stop-opacity="0"/>'
-        f'</linearGradient></defs>'
+        f'<stop offset="0" stop-color="{TEXT}" stop-opacity="0.22"/><stop offset="1" stop-color="{TEXT}" stop-opacity="0"/>'
+        f'</linearGradient>'
+        f'<clipPath id="reveal"><rect x="{left - 5}" y="0" width="0" height="{H}">'
+        f'<animate attributeName="width" from="0" to="{pw + 10}" begin="{start}s" dur="{dur}s" fill="freeze" calcMode="spline" keySplines=".4 0 .2 1" keyTimes="0;1"/>'
+        f'</rect></clipPath></defs>'
+        f'<g clip-path="url(#reveal)">'
         f'<polygon points="{area}" fill="url(#fade)"/>'
-        f'<polyline points="{pts}" fill="none" stroke="{TEXT}" stroke-width="2" stroke-linejoin="round"/>'
+        f'<polyline points="{pts}" fill="none" stroke="{TEXT}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>'
+        f'</g>'
     )
+
+    peak = max(range(n_days), key=lambda i: values[i])
     for i, v in enumerate(values):
-        body += f'<circle cx="{x(i):.1f}" cy="{y(v):.1f}" r="3" fill="{TEXT}"><title>{series[i]}: {v}</title></circle>'
+        cx, cy = f"{x(i):.1f}", f"{y(v):.1f}"
+        body += (
+            f'<circle class="dot" style="animation-delay:{at(i):.2f}s" cx="{cx}" cy="{cy}" r="3.2" fill="{TEXT}">'
+            f'<title>{fmt_date(series[i])}: {v} contributions</title></circle>'
+        )
+        # label only local peaks, so numbers never sit on top of a rising line
+        is_peak = v >= (values[i - 1] if i > 0 else 0) and v >= (values[i + 1] if i < n_days - 1 else 0)
+        if v > 0 and is_peak:
+            body += (
+                f'<text class="val" style="animation-delay:{at(i) + 0.15:.2f}s" x="{cx}" y="{y(v) - 10:.1f}" '
+                f'text-anchor="middle" font-size="10" font-weight="600" fill="{TEXT}">{v}</text>'
+            )
+
+    # pulsing rings on the busiest day and on today
+    end = start + dur + 0.3
+    for i in sorted({peak, n_days - 1}):
+        if values[i] == 0 and i == peak:
+            continue
+        body += (
+            f'<circle cx="{x(i):.1f}" cy="{y(values[i]):.1f}" r="4" fill="none" stroke="{TEXT}" stroke-width="1.5" opacity="0">'
+            f'<animate attributeName="r" values="4;13" dur="1.6s" begin="{end:.2f}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="opacity" values="0.9;0" dur="1.6s" begin="{end:.2f}s" repeatCount="indefinite"/>'
+            f'</circle>'
+        )
     return card(W, H, body)
 
 
