@@ -158,10 +158,12 @@ def fmt_date(d, with_year=True):
 
 def fmt_range(r, today):
     a, b = r
-    same_year = a.year == b.year == today.year
     if a == b:
-        return fmt_date(a, not same_year)
-    return f"{fmt_date(a, not same_year)} - {fmt_date(b, not same_year)}"
+        return fmt_date(a, a.year != today.year)
+    if a.year == b.year:
+        # "Nov 23 - Nov 30, 2025", or "Dec 1 - Dec 3" for the current year
+        return f"{fmt_date(a, False)} - {fmt_date(b, b.year != today.year)}"
+    return f"{fmt_date(a)} - {fmt_date(b)}"
 
 
 # ---------- SVG cards ----------
