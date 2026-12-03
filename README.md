@@ -17,31 +17,50 @@ Hello there! I'm **_Syahril Aprialsyah_**, an Information Systems student and we
 
 <br clear="right"/>
 
-<p align="center">
-  🏛️ <b><i>Studying Information Systems at UIN Imam Bonjol Padang</i></b><br/>
-  🏗️ <b><i>Web Developer at Time Language Center (ERP System)</i></b><br/>
-  🕌 <b><i>Built the attendance system for Pondok Pesantren YATI</i></b><br/>
-  🏢 <b><i>Web Developer Intern at Kominfo</i></b><br/>
-  📍 <b><i>Padang, West Sumatra</i></b>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h3>🎓</h3>
+      <b>Education</b><br/>
+      <sub>Information Systems<br/>UIN Imam Bonjol Padang</sub>
+    </td>
+    <td align="center" width="50%">
+      <h3>📍</h3>
+      <b>Location</b><br/>
+      <sub>Padang, West Sumatra<br/>Indonesia</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>💼</h3>
+      <b>Experience</b><br/>
+      <sub>ERP System · Time Language Center<br/>Attendance System · Ponpes YATI<br/>Web Dev Intern · Kominfo</sub>
+    </td>
+    <td align="center">
+      <h3>🚀</h3>
+      <b>Focus</b><br/>
+      <sub>Information Systems · ERP<br/>Web Apps · Requirements Analysis</sub>
+    </td>
+  </tr>
+</table>
 
 <h2 align="center">⚙️ Technologies</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/Laravel-000000?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
-  <img src="https://img.shields.io/badge/Filament-000000?style=for-the-badge&logo=laravel&logoColor=white" alt="Filament"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
+  <img src="https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logo=laravel&logoColor=black" alt="Filament"/>
   <br/>
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
 </p>
 
