@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3a3a"/>
+      <stop offset="0.55" stop-color="#bdbdbd"/>
+      <stop offset="1" stop-color="#e8e8e8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.55" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dune1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a5a5a"/>
+      <stop offset="1" stop-color="#1a1a1a"/>
+    </linearGradient>
+    <linearGradient id="dune2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3a3a"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#cfcfcf" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="320" fill="url(#sky)"/>
+  <ellipse cx="500" cy="190" rx="520" ry="120" fill="url(#glow)"/>
+
+  <!-- far dunes -->
+  <path d="M0 215 C 120 190, 230 200, 340 212 S 560 188, 680 205 S 880 196, 1000 210 L1000 320 L0 320 Z" fill="url(#dune1)" opacity="0.85"/>
+  <!-- near dunes -->
+  <path d="M0 250 C 140 222, 260 238, 380 252 C 470 262, 540 236, 640 238 C 760 240, 860 262, 1000 240 L1000 320 L0 320 Z" fill="url(#dune2)"/>
+  <!-- dune ridges -->
+  <path d="M0 250 C 140 222, 260 238, 380 252" fill="none" stroke="#8a8a8a" stroke-width="1.2" opacity="0.6"/>
+  <path d="M640 238 C 760 240, 860 262, 1000 240" fill="none" stroke="#8a8a8a" stroke-width="1.2" opacity="0.6"/>
+
+  <!-- winding river -->
+  <path d="M492 214 C 470 230, 530 238, 505 252 C 478 266, 410 272, 455 290 C 500 306, 610 300, 560 320 L 470 320 C 520 300, 420 302, 400 288 C 380 270, 470 262, 492 250 C 512 238, 452 230, 492 214 Z" fill="url(#river)"/>
+
+  <!-- title box -->
+  <rect x="240" y="62" width="520" height="104" rx="6" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
+  <text x="500" y="108" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="30" fill="#111111" letter-spacing="1">Welcome to Syahril's Github</text>
+  <text x="500" y="146" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="24" fill="#111111">&lt;/&gt;</text>
+</svg>

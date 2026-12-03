@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#000000"/>
+
+  <!-- twinkling stars -->
+  <g fill="#ffffff">
+    <circle cx="30" cy="40" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="260" cy="30" r="1.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="220" cy="80" r="1"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="120" r="1"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="275" cy="170" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="25" cy="230" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="20" r="1"><animate attributeName="opacity" values="1;0.4;1" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="250" cy="270" r="1"><animate attributeName="opacity" values="0.5;1;0.5" dur="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="95" cy="275" r="1.2"><animate attributeName="opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="185" cy="50" r="0.8"/>
+    <circle cx="45" cy="185" r="0.8"/>
+    <circle cx="210" cy="255" r="0.8"/>
+  </g>
+
+  <!-- floating laptop -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="4s" repeatCount="indefinite"/>
+    <!-- screen -->
+    <rect x="80" y="95" width="140" height="92" rx="6" fill="#111111" stroke="#e6e6e6" stroke-width="2.5"/>
+    <rect x="88" y="103" width="124" height="76" rx="2" fill="#050505"/>
+    <!-- code lines typing -->
+    <g fill="#e6e6e6">
+      <rect x="95" y="111" height="4" rx="2" width="0">
+        <animate attributeName="width" values="0;55;55;55;0" keyTimes="0;0.15;0.8;0.95;1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="105" y="122" height="4" rx="2" width="0" fill="#9a9a9a">
+        <animate attributeName="width" values="0;0;80;80;0" keyTimes="0;0.15;0.3;0.95;1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="105" y="133" height="4" rx="2" width="0" fill="#9a9a9a">
+        <animate attributeName="width" values="0;0;60;60;0" keyTimes="0;0.3;0.45;0.95;1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="115" y="144" height="4" rx="2" width="0">
+        <animate attributeName="width" values="0;0;70;70;0" keyTimes="0;0.45;0.6;0.95;1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="95" y="155" height="4" rx="2" width="0">
+        <animate attributeName="width" values="0;0;30;30;0" keyTimes="0;0.6;0.7;0.95;1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="95" y="166" width="7" height="5" fill="#ffffff">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <!-- keyboard base -->
+    <path d="M66 190 H234 L246 204 H54 Z" fill="#1a1a1a" stroke="#e6e6e6" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="130" y="194" width="40" height="4" rx="2" fill="#555555"/>
+    <!-- </> badge -->
+    <text x="150" y="80" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="18" fill="#bdbdbd">&lt;/&gt;</text>
+  </g>
+
+  <!-- shadow -->
+  <ellipse cx="150" cy="240" rx="70" ry="6" fill="#ffffff" opacity="0.08">
+    <animate attributeName="rx" values="70;60;70" dur="4s" repeatCount="indefinite"/>
+  </ellipse>
+</svg>
